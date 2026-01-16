@@ -62,3 +62,11 @@ dart run package_rename --path="package_rename_config.yaml"
     └───utils
 
 ```
+
+
+## 📺 Demo Video
+
+[![Watch on YouTube](https://img.youtube.com/vi/q8dh4FB4WAE/maxresdefault.jpg)](https://www.youtube.com/watch?v=q8dh4FB4WAE)
+
+> Click the image above to watch the full video on YouTube.
+
