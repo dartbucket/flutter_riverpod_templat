@@ -1,0 +1,32 @@
+package_rename_config:
+  android:
+    app_name: "My App" # Display name
+    package_name: "com.dartbucket.app" # Package name
+    override_old_package: "com.old.app" # Optional: Cleans up old folder structure
+    lang: "kotlin" # Optional: "kotlin" (default) or "java"
+
+  ios:
+    app_name: "My App" # Display name
+    bundle_name: "My App" # Bundle name
+    package_name: "com.dartbucket.app" # Product Bundle Identifier
+
+  linux:
+    app_name: "My App" # Window title
+    package_name: "com.dartbucket.app" # Application ID
+    exe_name: "my_app" # Executable name (binary)
+
+  macos:
+    app_name: "My App" # Product name
+    package_name: "com.dartbucket.app" # Product Bundle Identifier
+    copyright_notice: "Copyright © 2024" # Copyright notice
+
+  web:
+    app_name: "My App" # App title & PWA name
+    short_app_name: "App" # PWA short name (defaults to app_name)
+    description: "Best App" # Web app description
+
+  windows:
+    app_name: "My App" # Window title & Software name
+    dartbucketanization: "My dartbucket" # dartbucketanization/Company name
+    copyright_notice: "Copyright © 2024" # Legal copyright
+    exe_name: "my_app" # Executable name (binary)
